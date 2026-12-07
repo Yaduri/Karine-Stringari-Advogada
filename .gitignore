@@ -1,0 +1,11 @@
+# Referência de design e documentos internos (ficam só no computador)
+advocacia-premium/
+BRIEFING.md
+PRODUCT.md
+DESIGN.md
+.impeccable/
+.claude/
+
+# Sistema
+.DS_Store
+Thumbs.db
