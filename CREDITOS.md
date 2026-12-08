@@ -26,6 +26,3 @@ Fotos do Unsplash sob a Licença Unsplash (uso comercial gratuito).
 - GSAP 3.13 + ScrollTrigger + SplitText (licença padrão GSAP, gratuita para uso comercial).
 - Lenis 1.3.4 (MIT).
 - three.js r187 (MIT).
-
-## Modelo
-Design baseado no modelo "advocacia-premium" do Hub Sites com IA.
